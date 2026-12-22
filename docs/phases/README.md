@@ -21,15 +21,15 @@
 | V1 / 11 — Settings and App Preferences | ✅ Completed | ✅ Completed |
 | V1 / 12 — UI/UX Polish | ✅ Completed | ✅ Completed |
 | V1 / 13 — Performance and Reliability | ✅ Completed | ✅ Completed |
-| V1 / 14 — Testing and Release Readiness | ✅ Phase prepared | ⏳ Validation pending |
-| V1 / 15 — V1 Finalization | ✅ Phase prepared | ⏳ Finalization pending |
+| V1 / 14 — Testing and Validation | ✅ Phase prepared | ⏳ Testing pending |
+| V1 / 15 — Release Packaging and Distribution | ✅ Phase prepared | ⏳ Release work pending |
 | V2 candidate — Saving Goals | ⏳ Proposed / not prepared | ⏳ Not started |
 
 ## 🔀 V1 Phase / Branch Mapping
 
 The names below are the **canonical Android branch names recorded by the documentation in `docs/` for V1**. They are created in the Android repository **one phase at a time**, only when development of that phase begins.
 
-**V1 branch convention:** `v1/phase/<phase-number>-<phase-name>`. V2 will use `v2/phase/...`.
+**V1 branch convention:** `v1/phase/<phase-number>-<phase-name>`. V2 will use `v2/phase/...`. Phase 14 is for testing and validation; Phase 15 is for standardized release packaging, versioning, and distribution.
 
 | Phase | Canonical Android Development Branch |
 |---|---|
@@ -46,8 +46,8 @@ The names below are the **canonical Android branch names recorded by the documen
 | V1 / 11 | [v1/phase/11-settings-and-app-preferences](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/11-settings-and-app-preferences) *(accepted, physically tested baseline)* |
 | V1 / 12 | [v1/phase/12-ui-ux-polish](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/12-ui-ux-polish) *(developer-accepted historical checkpoint)* |
 | V1 / 13 | [v1/phase/13-performance-and-reliability](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/13-performance-and-reliability) *(developer accepted; changes merged into `main` through PR #26)* |
-| V1 / 14 | [v1/phase/14-testing-and-release-readiness](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/14-testing-and-release-readiness) *(created when Phase 14 begins)* |
-| V1 / 15 | [v1/phase/15-v1-finalization](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/15-v1-finalization) *(created when Phase 15 begins)* |
+| V1 / 14 | [v1/phase/14-testing-and-validation](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/14-testing-and-release-readiness) *(created when Phase 14 begins)* |
+| V1 / 15 | [v1/phase/15-release-packaging-and-distribution](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/15-v1-finalization) *(created when Phase 15 begins)* |
 | 16 | — |
 
 ### 🧾 Status Interpretation
@@ -62,7 +62,7 @@ TermRunway intentionally separates **phase preparation** from **actual feature o
 - A phase may contain refinement, hardening, optimization, edge-case handling, UX polish, or validation without introducing a new feature.
 - AI must verify actual implementation/history before reporting Feature / Refinement Status.
 
-The current phase statuses above are the canonical AI↔developer communication state for **V1**.
+The current phase statuses above are the canonical AI↔developer communication state for **V1**. V1 product scope is considered complete; Phases 14 and 15 are operational follow-through, not new feature-development phases.
 
 V2 will receive a new phase sequence beginning at **V2 Phase 01** after V1 completion.
 
