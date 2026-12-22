@@ -6,7 +6,7 @@
 
 **TermRunway Android 1.0.0**
 
-Status: **Working product / V1 testing and release readiness**
+Status: **V1 product scope completed / testing and release operations pending**
 
 **Phase numbering:** Current cycle = **V1 Phase 01–15**. After V1 acceptance, the next cycle begins at **V2 Phase 01**.
 
@@ -90,8 +90,8 @@ The product has been organized into these V1 phases:
 11. V1 Phase 11 — Settings and App Preferences
 12. V1 Phase 12 — UI/UX Polish
 13. V1 Phase 13 — Performance and Reliability
-14. V1 Phase 14 — Testing and Release Readiness
-15. V1 Phase 15 — V1 Finalization
+14. V1 Phase 14 — Testing and Validation
+15. V1 Phase 15 — Release Packaging and Distribution
 
 These phase names represent the **V1 product-development history** and should remain understandable even if implementation branches or file structures change.
 
@@ -103,11 +103,15 @@ After V1 completion, do not continue to Phase 16. The next major cycle restarts 
 
 V1 Phases 01–13 have been implemented and developer-accepted. Phase 13 is merged into `main` through [PR #26](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/pull/26). The developer confirmed physical-device testing and acceptance on **2026-10-20**. The merge's [GitHub Actions run](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/actions/runs/39406500661) passed both the unit-test and debug APK build steps.
 
-**Next phase: V1 Phase 14 — Testing and Release Readiness.**
+**V1 product scope: completed and accepted by the developer/product owner.** No additional product features are implied by the remaining V1 phases.
 
-Its phase plan is prepared, but its development branch has not been created. Create `v1/phase/14-testing-and-release-readiness` from the latest `main` only when Phase 14 begins. Focus on validating real user workflows, financial calculations, migration and backup/restore safety, notifications, regression behavior, and release readiness. Do not expand product scope without an accepted product decision.
+**Next phase: V1 Phase 14 — Testing and Validation.** Its purpose is to validate the existing V1 product: real user workflows, financial calculations, edge cases, regression behavior, backup/restore, notifications, and physical-device behavior. This phase is testing and quality validation, not new product-scope development.
 
-V1 Phase 15 remains the final consolidation phase after Phase 14. There is intentionally no V1 Phase 16.
+**Following phase: V1 Phase 15 — Release Packaging and Distribution.** Its purpose is to standardize preparing and releasing Android app packages, including versioning and the associated release/distribution work. The detailed release checklist will be defined when Phase 15 begins; do not invent release requirements in advance.
+
+The previously existing `v1/phase/14-testing-and-release-readiness` branch is not an accepted Phase 14 implementation baseline and is intended to be removed because its history includes unrelated repository-audit commits. Do not reuse it. When Phase 14 begins, create a clean `v1/phase/14-testing-and-validation` branch from the then-current `main`. Create `v1/phase/15-release-packaging-and-distribution` from the appropriate accepted baseline when Phase 15 begins.
+
+There is intentionally no V1 Phase 16.
 
 ## README Status
 
