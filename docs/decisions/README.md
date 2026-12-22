@@ -15,6 +15,7 @@
 | [005](005-analysis-first-ai-handoff.md) | Analysis-First AI Development Handoff | Gives new AI sessions durable context before implementation |
 | [006](006-saving-goals.md) | Saving Goals | Adds explicit future-saving intent without creating a third product mode |
 | [007](007-incremental-architecture-evolution.md) | Incremental Architecture Evolution | Keeps architecture adaptable without speculative rewrites |
+| [008](008-v1-testing-and-release-phase-boundaries.md) | V1 Testing and Release Phase Boundaries | Separates product validation from standardized package releases |
 
 ## 🗃️ Decision Categories
 
