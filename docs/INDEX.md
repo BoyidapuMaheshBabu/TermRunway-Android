@@ -60,8 +60,8 @@ The names below are the **canonical Android branch names** for the **V1 phase se
 | V1 / 11 | [v1/phase/11-settings-and-app-preferences](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/11-settings-and-app-preferences) *(accepted, physically tested baseline)* |
 | V1 / 12 | [v1/phase/12-ui-ux-polish](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/12-ui-ux-polish) *(developer-accepted historical checkpoint)* |
 | V1 / 13 | [v1/phase/13-performance-and-reliability](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/13-performance-and-reliability) *(developer accepted; changes merged into `main` through PR #26)* |
-| V1 / 14 | [v1/phase/14-testing-and-validation](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/14-testing-and-release-readiness) *(clean branch; create when Phase 14 begins)* |
-| V1 / 15 | [v1/phase/15-release-packaging-and-distribution](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/15-v1-finalization) *(create when Phase 15 begins)* |
+| V1 / 14 | [v1/phase/14-testing-and-validation](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/14-testing-and-validation) *(clean branch; create when Phase 14 begins)* |
+| V1 / 15 | [v1/phase/15-release-packaging-and-distribution](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/15-release-packaging-and-distribution) *(create when Phase 15 begins)* |
 | 16 | — |
 
 > **Status rule:** A Product phase can be prepared without its Android branch existing. The phase documents record the canonical branch names; Android creates only the next active phase branch. Phase numbers are scoped to the major product version: V1 uses Phase 01–15, then V2 restarts at Phase 01. Feature / Refinement Status is determined from actual work, validation, and developer acceptance.
