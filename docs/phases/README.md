@@ -46,8 +46,8 @@ The names below are the **canonical Android branch names recorded by the documen
 | V1 / 11 | [v1/phase/11-settings-and-app-preferences](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/11-settings-and-app-preferences) *(accepted, physically tested baseline)* |
 | V1 / 12 | [v1/phase/12-ui-ux-polish](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/12-ui-ux-polish) *(developer-accepted historical checkpoint)* |
 | V1 / 13 | [v1/phase/13-performance-and-reliability](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/13-performance-and-reliability) *(developer accepted; changes merged into `main` through PR #26)* |
-| V1 / 14 | [v1/phase/14-testing-and-validation](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/14-testing-and-release-readiness) *(created when Phase 14 begins)* |
-| V1 / 15 | [v1/phase/15-release-packaging-and-distribution](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/15-v1-finalization) *(created when Phase 15 begins)* |
+| V1 / 14 | [v1/phase/14-testing-and-validation](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/14-testing-and-validation) *(created when Phase 14 begins)* |
+| V1 / 15 | [v1/phase/15-release-packaging-and-distribution](https://github.com/BoyidapuMaheshBabu/TermRunway-Android/tree/v1/phase/15-release-packaging-and-distribution) *(created when Phase 15 begins)* |
 | 16 | — |
 
 ### 🧾 Status Interpretation
